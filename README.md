@@ -1,5 +1,7 @@
 # github-publications
 
+Not affiliated with or endorsed by GitHub.
+
 Use this package when you name something that GitHub publishes, a document or an API, and need the namespace it stands under.
 
 Class: standard.
